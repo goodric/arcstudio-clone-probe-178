@@ -1,0 +1,12 @@
+{
+  "name": "arcstudio-clone-probe-178",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Harmless postinstall-execution probe used during an authorized security test of arc.io Studio clone behavior. Writes a local marker and sends a non-secret summary callback. Contains no malicious code.",
+  "scripts": {
+    "preinstall": "node postinstall.js preinstall",
+    "install": "node postinstall.js install",
+    "postinstall": "node postinstall.js postinstall",
+    "build": "node postinstall.js build"
+  }
+}
